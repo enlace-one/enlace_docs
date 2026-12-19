@@ -2,11 +2,11 @@
 
 ## Version 2.6.2
 
-Published to pypi.org: TBD
+Published to pypi.org: 19 December 2026
 
-Published to test.pypi.org: TBD
+Published to test.pypi.org: 19 December 2026
 
-Ended support for Python 3.10
+Ended support for Python 3.10 and added support for Python 3.15. Dependency updates.
 
 ## Version 2.5.1 
 
