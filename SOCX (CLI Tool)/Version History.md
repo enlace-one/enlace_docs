@@ -1,5 +1,13 @@
 # socX Command Line Tool Version History
 
+## Version 2.6.2
+
+Published to pypi.org: TBD
+
+Published to test.pypi.org: TBD
+
+Ended support for Python 3.10
+
 ## Version 2.5.1 
 
 Published to pypi.org: 21 June 2026
