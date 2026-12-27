@@ -1,5 +1,11 @@
 # Enlace Factors Version History
 
+## 1.9
+Web Release: 12.20.2026
+Extension Release: 12.20.2026
+
+Increases encryption security. Removes account-level global PIN, but adds an itemized pin. 
+
 ## 1.6 
 Web Release: 6.20.2026
 Extension Release: N/A
